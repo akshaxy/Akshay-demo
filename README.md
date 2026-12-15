@@ -1,4 +1,4 @@
 # Akshay-demo
 This is my first Git Repository.
 <br>
-Author - Akshay Chouhan
+Author - Akshay Chouhan (Java Developer)
